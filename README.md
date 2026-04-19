@@ -1,3 +1,3 @@
 `curl https://raw.githubusercontent.com/H1dery/starship-theme/refs/heads/main/starship.toml -o ~/.config/starship.toml`
 
-<img width="1236" height="132" alt="image" src="https://github.com/user-attachments/assets/753fb714-3f63-4071-8163-d8bcaae7c2de" />
+<img width="1750" height="138" alt="image" src="https://github.com/user-attachments/assets/a08f8898-6cba-4486-8b3b-c4938729d0af" />
